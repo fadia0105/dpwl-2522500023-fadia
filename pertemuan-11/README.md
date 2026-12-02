@@ -89,32 +89,7 @@ Admin harus memastikan seluruh kendaraan, kunci, dan dokumen pendukung telah dis
 
 ## Pengujian Integrasi View Serah Terima
 Pengujian dilakukan melalui browser untuk memastikan halaman daftar dan detail serah terima kendaraan terintegrasi dengan Controller, Model, route, dan menu aplikasi.
-Hasil pengujian:
-- Menu Serah Terima: [isi hasil pengujian aktual].
-- Halaman daftar transaksi: [isi hasil pengujian aktual].
-- Halaman detail transaksi: [isi hasil pengujian aktual].
-- Informasi penyewa, pembayaran, dan kendaraan: [isi hasil pengujian aktual].
-- Informasi dokumen KTP dan SIM A: [isi hasil pengujian aktual].
-- Tampilan form serah terima: [isi hasil pengujian aktual].
-- Pencegahan pemrosesan ulang: [isi hasil pengujian aktual].
-- Pesan notifikasi: [isi hasil pengujian aktual].
-
-## G. Skenario Pengujian Penugasan P11
-
-| No. | Skenario | Hasil yang Diharapkan | Hasil Aktual | Status |
-|-----|----------|-----------------------|--------------|--------|
-| 1 | Transaksi `disetujui`, DP `valid`, KTP dan SIM A tersedia | Serah terima berhasil, `wkt_ambil` terisi, status menjadi `aktif` | [isi] | [isi] |
-| 2 | Transaksi `disetujui`, DP `valid`, KTP/SIM A belum ada, diunggah saat proses | Dokumen tersimpan, serah terima berhasil | [isi] | [isi] |
-| 3 | Pembayaran DP belum valid | Transaksi tidak muncul di daftar / serah terima ditolak | [isi] | [isi] |
-| 4 | KTP atau SIM A belum tersedia dan tidak diunggah | Proses ditolak dengan pesan kesalahan | [isi] | [isi] |
-| 5 | Unggah berkas bukan JPEG/PNG/WEBP | Ditolak, pesan format tidak valid | [isi] | [isi] |
-| 6 | Unggah berkas lebih dari 5 MB | Ditolak, pesan ukuran tidak valid | [isi] | [isi] |
-| 7 | Transaksi berstatus `aktif` diproses kembali | Ditolak, formulir tidak ditampilkan | [isi] | [isi] |
-| 8 | Akses halaman tanpa login admin | Dialihkan / ditolak | [isi] | [isi] |
-| 9 | Akses route proses dengan metode GET | Respons 405 Method Not Allowed | [isi] | [isi] |
-| 10 | Kode transaksi tidak ada | Respons 404 | [isi] | [isi] |
-| 11 | Status kendaraan setelah serah terima | Tetap `disewa` | [isi] | [isi] |
-| 12 | Tidak ada pembayaran baru dibuat | Tabel `t_bayar` tidak berubah | [isi] | [isi] |
+si hasil pengujian aktual.
 
 
 | Berkas | Keterangan |
