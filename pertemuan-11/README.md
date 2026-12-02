@@ -87,10 +87,6 @@ Petunjuk pada formulir mencantumkan format JPEG, PNG, dan WEBP dengan ukuran mak
 Formulir konfirmasi dikirim menggunakan metode POST ke route proses serah terima berdasarkan kode transaksi. Formulir mendukung unggah dokumen melalui `multipart/form-data` dan menyediakan konfirmasi sebelum permintaan dikirimkan.
 Admin harus memastikan seluruh kendaraan, kunci, dan dokumen pendukung telah diserahkan secara fisik kepada penyewa. Setelah proses berhasil, Model mencatat waktu aktual pengambilan pada `wkt_ambil` dan mengubah status transaksi menjadi `aktif`. Transaksi yang sudah aktif tidak dapat diproses kembali.
 
-## Pengujian Integrasi View Serah Terima
-Pengujian dilakukan melalui browser untuk memastikan halaman daftar dan detail serah terima kendaraan terintegrasi dengan Controller, Model, route, dan menu aplikasi.
-si hasil pengujian aktual.
-
 
 | Berkas | Keterangan |
 |--------|------------|
